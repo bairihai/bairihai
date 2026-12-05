@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <sub>全量收录 <b>50 仓</b>（个人 48 + 组织 2） · 🔒 私有仓库（未标即公开） · <code>🤖 AI</code> 协同维护 · <code>📦 归档</code> 只读封存</sub>
+  <sub>全量收录 <b>50 仓</b>（个人 48 + 组织 2） · <code>🔒私有</code> 未标即公开 · <code>🤖 AI</code> 协同维护 · <code>📦 归档</code> 只读封存</sub>
 </p>
 
 ---
@@ -32,19 +32,22 @@
   <tr>
     <td width="500" valign="top">
       <a href="https://github.com/bairihai/Text-maestro"><b>Text-maestro</b></a><br/>
-      <code>主力</code> 文本分析工具箱（GUI / CLI / 网页版 / Obsidian 插件）<br/>
+      <code>主力</code><br/>
+      文本分析工具箱（GUI / CLI / 网页版 / Obsidian 插件）<br/>
       <sub>★ 1 · 更新 2026-08-11</sub>
     </td>
     <td width="500" valign="top">
       <a href="https://github.com/bairihai/Obsidian-template-vault"><b>Obsidian-template-vault</b></a><br/>
-      <code>主力</code> Obsidian 打包预制样板间，拎包入住，持续更新三年<br/>
+      <code>主力</code><br/>
+      Obsidian 打包预制样板间，拎包入住，持续更新三年<br/>
       <sub>★ 7 · 更新 2026-06-23</sub>
     </td>
   </tr>
   <tr>
     <td width="500" valign="top">
       <a href="https://github.com/bairihai/My-profile"><b>My-profile</b></a><br/>
-      🔒 <code>主力</code> 个人全平台网络档案聚合网站（记录与观察自己）<br/>
+      <code>🔒私有</code> <code>主力</code><br/>
+      个人全平台网络档案聚合网站（记录与观察自己）<br/>
       <sub>★ 1 · 更新 2026-09-26</sub>
     </td>
     <td width="500" valign="top">
@@ -68,7 +71,8 @@
   <tr>
     <td width="500" valign="top">
       <a href="https://github.com/bairihai/Save-web-page"><b>Save-web-page</b></a><br/>
-      🔒 Node.js + Puppeteer 网页快照 API（早期实验）<br/>
+      <code>🔒私有</code><br/>
+      Node.js + Puppeteer 网页快照 API（早期实验）<br/>
       <sub>★ 1 · 更新 2023-06-10</sub>
     </td>
     <td width="500"></td>
@@ -82,36 +86,42 @@
   <tr>
     <td width="500" valign="top">
       <a href="https://github.com/bairihai/sd-wiki"><b>sd-wiki</b></a><br/>
-      🔒 <code>🤖 AI</code> 《山巅》(SD) 设定 Wiki 镜像仓<br/>
+      <code>🔒私有</code> <code>🤖 AI</code><br/>
+      《山巅》(SD) 设定 Wiki 镜像仓<br/>
       <sub>更新 2026-11-20</sub>
     </td>
     <td width="500" valign="top">
       <a href="https://github.com/bairihai/tt-wiki"><b>tt-wiki</b></a><br/>
-      🔒 <code>🤖 AI</code> 《天堂》(TT) 设定 Wiki 镜像仓<br/>
+      <code>🔒私有</code> <code>🤖 AI</code><br/>
+      《天堂》(TT) 设定 Wiki 镜像仓<br/>
       <sub>更新 2026-11-20</sub>
     </td>
   </tr>
   <tr>
     <td width="500" valign="top">
       <a href="https://github.com/bairihai/Myrtle-Monsoon"><b>Myrtle-Monsoon</b></a><br/>
-      🔒 《紫洋流》2026 起合并文集与日记（持续更新） · <a href="https://gitee.com/bairihai/myrtle-monsoon">Gitee</a><br/>
+      <code>🔒私有</code><br/>
+      《紫洋流》2026 起合并文集与日记（持续更新） · <a href="https://gitee.com/bairihai/myrtle-monsoon">Gitee</a><br/>
       <sub>更新 2026-06-20</sub>
     </td>
     <td width="500" valign="top">
       <a href="https://github.com/bairihai/Illumination-of-Unrealized"><b>Illumination-of-Unrealized</b></a><br/>
-      🔒 <code>📦 归档</code> 《新航站》归一与杂文集（2026.1.1 封笔归档） · <a href="https://gitee.com/bairihai/illumination-of-unrealized">Gitee</a><br/>
+      <code>🔒私有</code> <code>📦 归档</code><br/>
+      《新航站》归一与杂文集（2026.1.1 封笔归档） · <a href="https://gitee.com/bairihai/illumination-of-unrealized">Gitee</a><br/>
       <sub>★ 1 · 更新 2025-12-31</sub>
     </td>
   </tr>
   <tr>
     <td width="500" valign="top">
       <a href="https://github.com/bairihai/Unity-me"><b>Unity-me</b></a><br/>
-      🔒 <code>📦 归档</code> 《万象我生》归一与杂文集（2025.2.4 完结归档） · <a href="https://gitee.com/bairihai/unity-me">Gitee</a><br/>
+      <code>🔒私有</code> <code>📦 归档</code><br/>
+      《万象我生》归一与杂文集（2025.2.4 完结归档） · <a href="https://gitee.com/bairihai/unity-me">Gitee</a><br/>
       <sub>★ 1 · 更新 2025-02-01</sub>
     </td>
     <td width="500" valign="top">
       <a href="https://github.com/bairihai/New-zone-dairy"><b>New-zone-dairy</b></a><br/>
-      🔒 <code>📦 归档</code> 2023 日记库归档（2025.2.4 关闭） · <a href="https://gitee.com/bairihai/new-zone-dairy">Gitee</a><br/>
+      <code>🔒私有</code> <code>📦 归档</code><br/>
+      2023 日记库归档（2025.2.4 关闭） · <a href="https://gitee.com/bairihai/new-zone-dairy">Gitee</a><br/>
       <sub>★ 1 · 更新 2023-08-01</sub>
     </td>
   </tr>
@@ -124,7 +134,8 @@
   <tr>
     <td width="500" valign="top">
       <a href="https://github.com/bairihai/bairihai"><b>bairihai</b></a><br/>
-      <code>🤖 AI</code> GitHub 个人主页与全量仓库分类总目录（本页源码）<br/>
+      <code>🤖 AI</code><br/>
+      GitHub 个人主页与全量仓库分类总目录（本页源码）<br/>
       <sub>更新 2026-12-05</sub>
     </td>
     <td width="500" valign="top">
@@ -142,12 +153,14 @@
   <tr>
     <td width="500" valign="top">
       <a href="https://github.com/bairihai/Reverse1999Wiki-in-Obsidian"><b>Reverse1999Wiki-in-Obsidian</b></a><br/>
-      <code>二开</code> 《重返未来：1999》Obsidian 本地维基（含个人提交）<br/>
+      <code>二开</code><br/>
+      《重返未来：1999》Obsidian 本地维基（含个人提交）<br/>
       <sub>Fork 自 <a href="https://github.com/ProudBenzene/Reverse1999Wiki-in-Obsidian"><code>ProudBenzene/Reverse1999Wiki-in-Obsidian</code></a> · 更新 2025-02-05</sub>
     </td>
     <td width="500" valign="top">
       <a href="https://github.com/bairihai/maa-copilot-frontend"><b>maa-copilot-frontend</b></a><br/>
-      <code>二开</code> MAA 抄作业前端（含个人提交）<br/>
+      <code>二开</code><br/>
+      MAA 抄作业前端（含个人提交）<br/>
       <sub>★ 1 · Fork 自 <a href="https://github.com/ZOOT-Plus/zoot-plus-frontend"><code>ZOOT-Plus/zoot-plus-frontend</code></a> · 更新 2024-06-12</sub>
     </td>
   </tr>
